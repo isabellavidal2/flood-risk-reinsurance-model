@@ -1,0 +1,13 @@
+asset_id,property_name,region,hazard_source,bfe_ft,bfe_source,ground_p10_ft,depth100_low_side_ft,eal_zone,eal_dem
+P001,Water Street Tower,NY Harbor coast,zone assumption,,not in SFHA,12.877228,,29675.092031502216,29678.221127493067
+P002,Seaport Life Science Center,Boston Harbor,zone assumption,,not in SFHA,9.561863,,15577.455157890538,15578.993788577818
+P003,Schuylkill Yards Apartments,Schuylkill River,zone assumption,,none,10.840906,,124970.62781409865,124978.74272324718
+P004,Port Newark Logistics Center,NY Harbor coast,BFE + DEM,8.0,zone polygon,7.370336,0.6296639442443848,243546.10896047184,63960.84544243605
+P005,State Street Office Building,Upper Hudson,zone assumption,,not in SFHA,82.73968,,1669.7877707379669,1669.952700547057
+P006,Observer Highway Residences,NY Harbor coast,BFE + DEM,9.0,zone polygon,10.063777,0.0,227332.12341111794,10215.393722245262
+P007,Edison Distribution Center,Raritan River,zone assumption,,not in SFHA,72.88517,,11558.959022885021,11560.107196404791
+P008,Harbor Point Office,NY Harbor coast,zone assumption,,not in SFHA,4.715925,,5003.958302166195,5004.452557724855
+P009,Freeport Shopping Plaza,NY Harbor coast,BFE + DEM,8.0,zone polygon,6.25663,1.7433700561523438,76526.5036175827,35278.66707148224
+P010,I-88 Regional Distribution Center,Schoharie / Catskills,BFE + DEM,891.0,BFE line,883.662,7.3380126953125,269542.82280938065,787784.0053334561
+P011,Schoharie Creek Self Storage,Schoharie / Catskills,BFE + DEM,607.0,BFE line,605.1117,1.8883056640625,20230.363157686148,7768.397825083768
+P012,Main Street Market,Schoharie / Catskills,BFE + DEM,1322.0,BFE line,1313.6473,8.3526611328125,36633.28508241615,130987.04809868432

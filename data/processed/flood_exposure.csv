@@ -1,0 +1,13 @@
+asset_id,property_name,property_type,city,state,property_value,worst_zone,worst_risk_class,max_bfe_ft,footprint_area,pct_footprint_in_sfha,pct_footprint_mapped,in_sfha
+P001,Water Street Tower,Office,New York,NY,545600000,X,Moderate (shaded X),,3073.9353852122,0.0,0.9999999999989737,False
+P002,Seaport Life Science Center,Office,Boston,MA,343100000,X,Minimal (X),,3750.38130919358,0.0,1.0,False
+P003,Schuylkill Yards Apartments,Multifamily,Philadelphia,PA,206700000,AE,High (A / SFHA),,2001.5992483178675,0.8527749888262216,0.9999999999981541,True
+P004,Port Newark Logistics Center,Industrial,Newark,NJ,121100000,AE,High (A / SFHA),8.0,45030.38111248152,0.3196383596732369,1.0000000000002196,True
+P005,State Street Office Building,Office,Albany,NY,33100000,X,Minimal (X),,1901.03376205207,0.0,1.0000000000000002,False
+P006,Observer Highway Residences,Multifamily,Hoboken,NJ,85200000,AE,High (A / SFHA),9.0,2401.5284700238417,0.9557432921602219,1.0000000000011933,True
+P007,Edison Distribution Center,Industrial,Edison,NJ,71300000,X,Minimal (X),,28821.0127220368,0.0,1.0000000000000002,False
+P008,Harbor Point Office,Office,Stamford,CT,154300000,X,Minimal (X),,2926.261241945055,0.0,1.0,False
+P009,Freeport Shopping Plaza,Retail,Freeport,NY,24300000,AE,High (A / SFHA),8.0,7528.353744579751,0.26036914853495535,1.0000000000002118,True
+P010,I-88 Regional Distribution Center,Industrial,Cobleskill,NY,66100000,AE,High (A / SFHA),,51238.63806799222,0.7764211368991855,1.0000000000002327,True
+P011,Schoharie Creek Self Storage,Self Storage,Schoharie,NY,4000000,AE,High (A / SFHA),,4082.947587750591,0.8632007287437724,1.0000000000023677,True
+P012,Main Street Market,Retail,Margaretville,NY,4100000,AE,High (A / SFHA),,2401.8741472394145,0.992451829923156,0.999999999998977,True

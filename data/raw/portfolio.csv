@@ -1,0 +1,13 @@
+asset_id,property_name,property_type,city,state,latitude,longitude,year_built,floors,footprint_sqft,gross_floor_area_sqft,property_value
+P001,Water Street Tower,Office,New York,NY,40.7052,-74.0083,1972,30,33067,992010,545600000
+P002,Seaport Life Science Center,Office,Boston,MA,42.3486,-71.042,2019,10,40365,403650,343100000
+P003,Schuylkill Yards Apartments,Multifamily,Philadelphia,PA,39.9525,-75.179,2016,24,21528,516672,206700000
+P004,Port Newark Logistics Center,Industrial,Newark,NJ,40.701,-74.156,2004,1,484375,484375,121100000
+P005,State Street Office Building,Office,Albany,NY,42.6505,-73.7545,1968,9,20451,184059,33100000
+P006,Observer Highway Residences,Multifamily,Hoboken,NJ,40.7395,-74.0275,2012,6,25833,154998,85200000
+P007,Edison Distribution Center,Industrial,Edison,NJ,40.5175,-74.354,1998,1,310000,310000,71300000
+P008,Harbor Point Office,Office,Stamford,CT,41.042,-73.54,2008,14,31484,440776,154300000
+P009,Freeport Shopping Plaza,Retail,Freeport,NY,40.648,-73.584,1985,1,80998,80998,24300000
+P010,I-88 Regional Distribution Center,Industrial,Cobleskill,NY,42.6795,-74.472,2010,1,551112,551112,66100000
+P011,Schoharie Creek Self Storage,Self Storage,Schoharie,NY,42.666,-74.312,1995,1,43917,43917,4000000
+P012,Main Street Market,Retail,Margaretville,NY,42.1475,-74.6495,1979,1,25833,25833,4100000

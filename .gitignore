@@ -1,0 +1,20 @@
+# Environments
+venv/
+geospatial/
+
+# OS / editor files
+.DS_Store
+.vscode/
+.claude/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large regenerable data (run src/get_fema_flood_data.py to recreate)
+data/raw/fema/
+data/raw/elevation/
+
+# Old version of the project, kept locally only
+archive/
